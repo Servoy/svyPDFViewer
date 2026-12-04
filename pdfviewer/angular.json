@@ -1,7 +1,8 @@
 {
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "cli": {
-    "analytics": "c73821cc-c3cd-481c-a275-0657b4a6c943"
+    "analytics": "c73821cc-c3cd-481c-a275-0657b4a6c943",
+    "packageManager": "pnpm"
   },
   "version": 1,
   "newProjectRoot": "projects",
@@ -9,21 +10,24 @@
     "@servoy/pdfviewer": {
       "projectType": "library",
       "root": "projects/pdfViewers",
-      "sourceRoot": "projects/pdfViewers/src",
+      "sourceRoot": "projects/pdfViewers",
       "prefix": "lib",
       "architect": {
         "build": {
-          "builder": "@angular/build:ng-packagr",
+          "builder": "@angular/build:library",
           "options": {
             "tsConfig": "projects/pdfViewers/tsconfig.lib.json",
-            "project": "projects/pdfViewers/ng-package.json"
+            "outputPath": "dist/servoy/pdfviewer",
+            "assets": [
+              "projects/pdfViewers/assets"
+            ]
           },
           "configurations": {
             "production": {
               "tsConfig": "projects/pdfViewers/tsconfig.lib.prod.json"
             },
             "development": {
-              "tsConfig": "projects/pdfViewers/tsconfig.lib.json"
+              "compilationMode": "full"
             }
           }
         },

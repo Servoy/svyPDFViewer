@@ -1,9 +1,9 @@
 {
+  "exports": {
+    ".": "./src/public-api.ts"
+  },
     "name": "@servoy/pdfviewer",
-    "version": "2026.9.3",
-    "dependencies": {
-      "tslib": "*"
-    },
+    "version": "2026.9.3-pre",
     "license": "MIT",
     "repository": {
       "type": "git",
