@@ -39,7 +39,7 @@
     "@types/luxon": "^3.7.4",
     "@typescript-eslint/types": "^8.67.0",
     "@typescript-eslint/utils": "^8.67.0",
-    "@vitest/coverage-v8": "4.1.11",
+    "@vitest/coverage-v8": "4.1.12",
     "adm-zip": "0.6.0",
     "angular-eslint": "^22.1.0",
     "eslint": "^10.8.1",
@@ -48,6 +48,6 @@
     "ng-packagr": "22.1.1",
     "typescript": "6.0.3",
     "typescript-eslint": "^8.67.0",
-    "vitest": "^4.1.11"
+    "vitest": "^4.1.12"
   }
 }
