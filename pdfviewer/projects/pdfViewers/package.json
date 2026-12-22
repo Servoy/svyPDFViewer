@@ -1,6 +1,6 @@
 {
     "name": "@servoy/pdfviewer",
-    "version": "2025.3.2",
+    "version": "2025.3.3-pre",
     "peerDependencies": {
       "@angular/common": "^19",
       "@angular/core": "^19",
